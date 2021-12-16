@@ -95,12 +95,13 @@ Pengaturan melalui script digunakan karena dengan menggunakan script kita akan l
 
 ## 4	Technical Design
 ### 4.1	Class Diagram
-![](https://drive.google.com/file/d/13NGGEo4ve-BZRlvt51Oub_EQkTUo-ioU/view?usp=sharing)
-https://drive.google.com/file/d/19QieBLsnU467fBrYbyvSaf2Pl-dMpDwr/view?usp=sharing
- 
+![](https://drive.google.com/drive/folders/1zl5gfzbB1BqEfgSyrJgytGg5Sh3nk-S1?usp=sharing)
+https://drive.google.com/drive/folders/1zl5gfzbB1BqEfgSyrJgytGg5Sh3nk-S1?usp=sharing 
+
+
 ### 4.2	Activity Diagram
-![](https://drive.google.com/file/d/19QieBLsnU467fBrYbyvSaf2Pl-dMpDwr/view?usp=sharing)
-https://drive.google.com/file/d/19QieBLsnU467fBrYbyvSaf2Pl-dMpDwr/view?usp=sharing
+![](https://drive.google.com/drive/folders/1zl5gfzbB1BqEfgSyrJgytGg5Sh3nk-S1?usp=sharing)
+https://drive.google.com/drive/folders/1zl5gfzbB1BqEfgSyrJgytGg5Sh3nk-S1?usp=sharing
 
 ## 5	Administrative Data
 ### 5.1	Server
